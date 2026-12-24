@@ -1,6 +1,4 @@
 def find_phone(phones, phone):
-    # Tìm nhị phân trong danh sách số điện thoại đã sắp xếp tăng dần.
-    # Trả về chỉ số nếu tìm thấy, ngược lại trả về None.
     lo = 0
     hi = len(phones) - 1
 
@@ -18,7 +16,6 @@ def find_phone(phones, phone):
 
 
 def priority_orders(orders, vip_phones):
-    # Giữ nguyên thứ tự đơn hàng ban đầu; chỉ lấy đơn của khách VIP.
     result = []
     for code, phone in orders:
         if find_phone(vip_phones, phone) is not None:
